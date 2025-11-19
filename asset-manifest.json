@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/To-Do-List-React/static/css/main.397d4e6b.chunk.css",
+    "main.js": "/To-Do-List-React/static/js/main.c903b1ff.chunk.js",
+    "main.js.map": "/To-Do-List-React/static/js/main.c903b1ff.chunk.js.map",
+    "runtime-main.js": "/To-Do-List-React/static/js/runtime-main.72f2ffbf.js",
+    "runtime-main.js.map": "/To-Do-List-React/static/js/runtime-main.72f2ffbf.js.map",
+    "static/js/2.d7056ab2.chunk.js": "/To-Do-List-React/static/js/2.d7056ab2.chunk.js",
+    "static/js/2.d7056ab2.chunk.js.map": "/To-Do-List-React/static/js/2.d7056ab2.chunk.js.map",
+    "index.html": "/To-Do-List-React/index.html",
+    "precache-manifest.e4303fd3a1bac616e8c155cc62557ac4.js": "/To-Do-List-React/precache-manifest.e4303fd3a1bac616e8c155cc62557ac4.js",
+    "service-worker.js": "/To-Do-List-React/service-worker.js",
+    "static/css/main.397d4e6b.chunk.css.map": "/To-Do-List-React/static/css/main.397d4e6b.chunk.css.map"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.72f2ffbf.js",
+    "static/js/2.d7056ab2.chunk.js",
+    "static/css/main.397d4e6b.chunk.css",
+    "static/js/main.c903b1ff.chunk.js"
+  ]
+}
